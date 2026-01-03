@@ -1,0 +1,374 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Venu Azmeera - Software Developer specializing in Frontend & Full-Stack Engineering">
+    <meta name="keywords" content="Venu Azmeera, Software Developer, Frontend Developer, Full-Stack Developer, React, React Native">
+    <meta name="author" content="Venu Azmeera">
+    <title>Venu Azmeera | Software Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <header>
+        <nav>
+            <div class="logo">VA</div>
+            <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+                <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Venu Azmeera</h1>
+            <p class="subtitle">Software Developer | Frontend & Full-Stack Engineering</p>
+            <div class="location">
+                <span>📍</span>
+                <span>Hyderabad, Telangana, India</span>
+            </div>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>
+                I'm a Software Developer with hands-on experience building, deploying, and maintaining web and mobile applications. I have worked on real production systems used by end users, primarily focusing on frontend development while also contributing to backend services.
+            </p>
+            <p>
+                I enjoy solving practical problems, improving user experience, and taking ownership of features from development to deployment. My work spans across modern web technologies and mobile platforms, with a strong emphasis on creating intuitive and performant user interfaces.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                    <span class="tag">React.js</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">Angular</span>
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Mobile Development</h3>
+                <div class="skill-tags">
+                    <span class="tag">React Native CLI</span>
+                    <span class="tag">Ionic</span>
+                    <span class="tag">Android</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Backend & Database</h3>
+                <div class="skill-tags">
+                    <span class="tag">Node.js</span>
+                    <span class="tag">REST APIs</span>
+                    <span class="tag">MongoDB</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>DevOps & Cloud</h3>
+                <div class="skill-tags">
+                    <span class="tag">Git</span>
+                    <span class="tag">Netlify</span>
+                    <span class="tag">AWS S3</span>
+                    <span class="tag">CloudFront</span>
+                    <span class="tag">CI/CD</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Other Skills</h3>
+                <div class="skill-tags">
+                    <span class="tag">SEO</span>
+                    <span class="tag">Performance Optimization</span>
+                    <span class="tag">UI/UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="fade-in">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="experience-item">
+            <div class="experience-header">
+                <div>
+                    <h3>Software Engineer I</h3>
+                    <p class="company-name">Smart Squad Digital Solutions</p>
+                    <p class="location-text">Hyderabad, Telangana</p>
+                </div>
+                <div class="duration">December 2022 – Present</div>
+            </div>
+            <ul>
+                <li>Worked on UI/UX-heavy web applications with a focus on usability and performance</li>
+                <li>Developed Android mobile applications using React Native CLI and Ionic</li>
+                <li>Built and integrated REST APIs using Node.js and MongoDB</li>
+                <li>Managed frontend and backend deployments and handled production issues when required</li>
+                <li>Collaborated closely with designers and other developers to deliver features end to end</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>CricLiveNews</h3>
+                    <p class="project-type">Web Application</p>
+                    <p>Live cricket scores and news platform delivering real-time updates to cricket fans. Implemented SEO improvements and optimized frontend performance for better user experience.</p>
+                    <a href="https://criclivenews.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Site →
+                    </a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>StrangeIn App</h3>
+                    <p class="project-type">Android Application</p>
+                    <p>Mobile application built with React Native CLI focusing on responsive UI, seamless API integration, and smooth user experience across different devices.</p>
+                    <a href="https://play.google.com/store/apps/details?id=com.strangein.app" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on Play Store →
+                    </a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Car Wash App</h3>
+                    <p class="project-type">Android Application</p>
+                    <p>Service-based mobile application with integrated backend APIs. Built frontend features and managed production releases for a smooth user experience.</p>
+                    <a href="https://play.google.com/store/apps/details?id=com.carwashfrontend" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on Play Store →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+            <div class="cta-buttons">
+                <a href="mailto:venuazmeera69@gmail.com" class="btn btn-primary">Send Email</a>
+            </div>
+            <div class="social-links">
+                <a href="mailto:venuazmeera69@gmail.com" title="Email" aria-label="Email">✉</a>
+                <a href="https://linkedin.com/in/venu-azmeera-524786209" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">in</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Venu Azmeera. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Venu Azmeera - Software Developer specializing in Frontend & Full-Stack Engineering">
+    <meta name="keywords" content="Venu Azmeera, Software Developer, Frontend Developer, Full-Stack Developer, React, React Native">
+    <meta name="author" content="Venu Azmeera">
+    <title>Venu Azmeera | Software Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <header>
+        <nav>
+            <div class="logo">VA</div>
+            <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+                <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="profile-image-container">
+                <img src="images/profile.jpg" alt="Venu Azmeera" class="profile-image">            
+            </div>
+            <h1>Venu Azmeera</h1>
+            <p class="subtitle">Software Developer | Frontend & Full-Stack Engineering</p>
+            <div class="location">
+                <span>📍</span>
+                <span>Hyderabad, Telangana, India</span>
+            </div>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>
+                I'm a Software Developer with hands-on experience building, deploying, and maintaining web and mobile applications. I have worked on real production systems used by end users, primarily focusing on frontend development while also contributing to backend services.
+            </p>
+            <p>
+                I enjoy solving practical problems, improving user experience, and taking ownership of features from development to deployment. My work spans across modern web technologies and mobile platforms, with a strong emphasis on creating intuitive and performant user interfaces.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                    <span class="tag">React.js</span>
+                    <span class="tag">Next.js</span>
+                    <span class="tag">Angular</span>
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Mobile Development</h3>
+                <div class="skill-tags">
+                    <span class="tag">React Native CLI</span>
+                    <span class="tag">Ionic</span>
+                    <span class="tag">Android</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Backend & Database</h3>
+                <div class="skill-tags">
+                    <span class="tag">Node.js</span>
+                    <span class="tag">REST APIs</span>
+                    <span class="tag">MongoDB</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>DevOps & Cloud</h3>
+                <div class="skill-tags">
+                    <span class="tag">Git</span>
+                    <span class="tag">Netlify</span>
+                    <span class="tag">AWS S3</span>
+                    <span class="tag">CloudFront</span>
+                    <span class="tag">CI/CD</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Other Skills</h3>
+                <div class="skill-tags">
+                    <span class="tag">SEO</span>
+                    <span class="tag">Performance Optimization</span>
+                    <span class="tag">UI/UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="fade-in">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="experience-item">
+            <div class="experience-header">
+                <div>
+                    <h3>Software Engineer I</h3>
+                    <p class="company-name">Smart Squad Digital Solutions</p>
+                    <p class="location-text">Hyderabad, Telangana</p>
+                </div>
+                <div class="duration">December 2022 – Present</div>
+            </div>
+            <ul>
+                <li>Worked on UI/UX-heavy web applications with a focus on usability and performance</li>
+                <li>Developed Android mobile applications using React Native CLI and Ionic</li>
+                <li>Built and integrated REST APIs using Node.js and MongoDB</li>
+                <li>Managed frontend and backend deployments and handled production issues when required</li>
+                <li>Collaborated closely with designers and other developers to deliver features end to end</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>CricLiveNews</h3>
+                    <p class="project-type">Web Application</p>
+                    <p>Live cricket scores and news platform delivering real-time updates to cricket fans. Implemented SEO improvements and optimized frontend performance for better user experience.</p>
+                    <a href="https://criclivenews.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View Live Site →
+                    </a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>StrangeIn App</h3>
+                    <p class="project-type">Android Application</p>
+                    <p>Mobile application built with React Native CLI focusing on responsive UI, seamless API integration, and smooth user experience across different devices.</p>
+                    <a href="https://play.google.com/store/apps/details?id=com.strangein.app" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on Play Store →
+                    </a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Car Wash App</h3>
+                    <p class="project-type">Android Application</p>
+                    <p>Service-based mobile application with integrated backend APIs. Built frontend features and managed production releases for a smooth user experience.</p>
+                    <a href="https://play.google.com/store/apps/details?id=com.carwashfrontend" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on Play Store →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+            <div class="cta-buttons">
+                <a href="mailto:venuazmeera69@gmail.com" class="btn btn-primary">Send Email</a>
+            </div>
+            <div class="social-links">
+                <a href="mailto:venuazmeera69@gmail.com" title="Email" aria-label="Email">✉</a>
+                <a href="https://linkedin.com/in/venu-azmeera-524786209" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">in</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Venu Azmeera. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
